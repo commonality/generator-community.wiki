@@ -170,7 +170,7 @@ $ yo community-repo
 
 __Usage__
 
-*Generate a READE document:*
+*Generate a `README` document:*
 
 ```shell
 # Generate a READE document
@@ -218,21 +218,21 @@ $ yo community-repo:license
 
 __Usage__
 
-*Generate a GitHub ISSUE_TEMPLATE and GitHub PULL_REQUEST_TEMPLATE:*
+*Generate a GitHub `ISSUE_TEMPLATE` and GitHub `PULL_REQUEST_TEMPLATE`:*
 
 ```shell
 # Generate a GitHub Issue and PR template
 $ yo community-repo:gh-templates
 ```
 
-*Only generate a GitHub ISSUE_TEMPLATE:*
+*Only generate a GitHub `ISSUE_TEMPLATE`:*
 
 ```shell
 # Generate a GitHub Issue template
 $ yo community-repo:gh-templates --issue
 ```
 
-*Only generate a GitHub PULL_REQUEST_TEMPLATE:*
+*Only generate a GitHub `PULL_REQUEST_TEMPLATE`:*
 
 ```shell
 # Generate a GitHub Pull Request template
