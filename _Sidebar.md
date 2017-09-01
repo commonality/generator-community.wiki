@@ -23,5 +23,5 @@
 [boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST
 [boilerplate-readme-url]: README
 [choose-a-license-url]: https://choosealicense.com/
-[wiki-why-open-source-url]: /Users/swindle/Projects/github/gregswindle/generator-community.wiki/Why-open-source?.md
+[wiki-why-open-source-url]: Why-open-source%3F
 [wiki-home-url]: Home
