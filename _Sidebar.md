@@ -6,6 +6,10 @@
 1. [`LICENSE`][choose-a-license-url]<br><small>Select an open source license
 1. [`README`][boilerplate-readme-url]<br><small>Your repo's home page
 
+### How-to articles
+
+* [Submit a PR that adds community standard docs][wiki-how-to-submit-pr-url]
+
 ### Other useful documents
 
 * [`CHANGELOG`][boilerplate-changelog-url]<br><small>Summarize changes over time
@@ -23,5 +27,6 @@
 [boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST
 [boilerplate-readme-url]: README
 [choose-a-license-url]: https://choosealicense.com/
+[wiki-how-to-submit-pr-url]: Submit-a-PR-that-adds-community-standard-docs
 [wiki-why-open-source-url]: Why-open-source%3F
 [wiki-home-url]: Home
