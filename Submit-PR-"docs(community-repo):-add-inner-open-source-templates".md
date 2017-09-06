@@ -116,7 +116,7 @@ __N/A__. Just a friendly helping hand from the VZ Inner and Open Source Program 
 
 ### PR check-list
 
-> **✅    Please review and check the appropriate items.**
+> **✅  Please review and check the appropriate items.**
 
 #### 1. Next steps
 
@@ -130,3 +130,4 @@ __N/A__. Just a friendly helping hand from the VZ Inner and Open Source Program 
 
 - [ ] The CONTRIBUTING guidelines provide detailed, unambiguous instructions that allow anyone in Verizon to contribute to your product and community.
 ```
+
