@@ -3,7 +3,7 @@
 <!-- toc -->
 
 - [1. Clone (or fork) the Git repository](#1-clone-or-fork-the-git-repository)
-- [2. Create a new `docs/iss-oss-community` branch](#2-create-a-new-docsiss-oss-community-branch)
+- [2. Create a new `docs/community-standards` branch](#2-create-a-new-docsiss-oss-community-branch)
 - [3. Add the boilerplate templates to the root directory](#3-add-the-boilerplate-templates-to-the-root-directory)
 - [4. Add the documents to Git](#4-add-the-documents-to-git)
 - [5. Commit and stage the documents](#5-commit-and-stage-the-documents)
@@ -21,10 +21,10 @@ git clone https://hostname.com/path/to/repo.git
 cd repo/
 ```
 
-### 2. Create a new `docs/iss-oss-community` branch
+### 2. Create a new `docs/community-standards` branch
 
 ```shell
-git checkout -b docs/iss-oss-community
+git checkout -b docs/community-standards
 ```
 
 ### 3. Add the boilerplate templates to the root directory
@@ -68,7 +68,7 @@ TODO: Replace the following string in all documents with your product's name:
 ### 6. Push the documents to `origin`
 
 ```shell
-git push origin docs/iss-oss-community
+git push origin docs/community-standards
 ```
 
 ### 7. Submit a pull request (PR)
