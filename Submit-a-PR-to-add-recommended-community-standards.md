@@ -59,6 +59,8 @@ your product with these recommended community standards
 
 TODO: Replace README.md and CONTRIBUTING.md's placeholder text with your
       product delivery team's custom instructions.
+TODO: Replace the following string in all documents with your product's name:
+      product-name
 
 "
 ```
