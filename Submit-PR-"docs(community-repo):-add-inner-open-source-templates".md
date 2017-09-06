@@ -64,10 +64,9 @@ your product with these recommended community standards
 3. CODE_OF_CONDUCT.md: Instructions for community _behavior_
 4. LICENSE: : Mitigate consumer/contributor legal risks (**not included**)
 
-TODO: Replace README.md and CONTRIBUTING.md's placeholder text with your
-      product delivery team's custom instructions.
-TODO: Replace the following string in all documents with your product's name:
-      product-name
+* **TODO:** Replace README.md and CONTRIBUTING.md's placeholder text with your product delivery team's custom instructions.
+* **TODO:** Replace the following string in all documents with your product's name:
+     product-name
 
 "
 ```
@@ -96,9 +95,9 @@ Build a community that encourages people to use, contribute to, and evangelize y
 3. CODE_OF_CONDUCT.md: Instructions for community _behavior_
 4. LICENSE: : Mitigate consumer/contributor legal risks (**not included**)
 
-  * TODO: Replace README.md and CONTRIBUTING.md's placeholder text with your product delivery team's custom instructions.
-  * TODO: Replace the following string in all documents with your product's name:
-      product-name
+* **TODO:** Replace README.md and CONTRIBUTING.md's placeholder text with your product delivery team's custom instructions.
+* **TODO:** Replace the following string in all documents with your product's name:
+     product-name
 
 ## Description of changes
 
