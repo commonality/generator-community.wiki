@@ -128,5 +128,8 @@ __N/A__. Just a friendly helping hand from the VZ Inner and Open Source Program 
 ##### 1.2. CONTRIBUTING.md
 
 - [ ] The CONTRIBUTING guidelines provide detailed, unambiguous instructions that allow anyone in Verizon to contribute to your product and community.
+
+
+
 ```
 
