@@ -8,7 +8,7 @@
 
 ### How-to articles
 
-* [Submit a PR that adds community standard docs][wiki-how-to-submit-pr-url]
+* [Submit a PR that adds community-standard docs][wiki-how-to-submit-pr-url]
 
 ### Other useful documents
 
