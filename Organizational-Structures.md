@@ -1,11 +1,16 @@
 ## Hierarchies
 
-### Resources
 
 ## Wirearchies
 
 
-### Resources
+## Mapping hierarchies to wirearchies
+
+
+## Organized traffic (fka "Governance")
+
+
+## Resources
 
 * [Organizational structure: moving back to flat][organizational-circle-moving-back-to-flat-url]
 * [Industrial and organizational psychology][industrial-and-organizational-psychology-url]
