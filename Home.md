@@ -162,7 +162,7 @@ __Usage__
 
 ```shell
 # Generate all recommended community docs
-$ yo community-repo
+$ yo community
 ```
 
 ### 3.1. __MVP1__: `README` sub-generator
@@ -174,7 +174,7 @@ __Usage__
 
 ```shell
 # Generate a READE document
-$ yo community-repo:readme
+$ yo community:readme
 ```
 
 ### 3.2. __MVP2__: Code Of Conduct sub-generator
@@ -186,7 +186,7 @@ __Usage__
 
 ```shell
 # Select a CODE_OF_CONDUCT document
-$ yo community-repo:code-of-conduct
+$ yo community:code-of-conduct
 ```
 
 ### 3.3. __MVP3__: Contributing Guidelines sub-generator
@@ -198,7 +198,7 @@ __Usage__
 
 ```shell
 # Generate a CONTRIBUTING document
-$ yo community-repo:contributing
+$ yo community:contributing
 ```
 
 ### 3.4. __MVP4__: License and CLA sub-generators
@@ -210,7 +210,7 @@ __Usage__
 
 ```shell
 # Select an open source license
-$ yo community-repo:license
+$ yo community:license
 ```
 
 ### 3.5. __MVP5__: GitHub Issue and PR templates sub-generators
@@ -222,21 +222,21 @@ __Usage__
 
 ```shell
 # Generate a GitHub Issue and PR template
-$ yo community-repo:gh-templates
+$ yo community:gh-templates
 ```
 
 *Only generate a GitHub `ISSUE_TEMPLATE`:*
 
 ```shell
 # Generate a GitHub Issue template
-$ yo community-repo:gh-templates --issue
+$ yo community:gh-templates --issue
 ```
 
 *Only generate a GitHub `PULL_REQUEST_TEMPLATE`:*
 
 ```shell
 # Generate a GitHub Pull Request template
-$ yo community-repo:gh-templates --pr
+$ yo community:gh-templates --pr
 ```
 
 
