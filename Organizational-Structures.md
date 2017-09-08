@@ -3,6 +3,7 @@
 
 ## Hierarchies
 
+Hierarchies, in and of themselves, 
 
 ## Wirearchies: open source process models
 
