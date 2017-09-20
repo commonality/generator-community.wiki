@@ -9,6 +9,7 @@
 ### How-to articles
 
 * [Submit a PR that adds community-standard docs][wiki-how-to-submit-pr-url]
+* [Release cheatsheet](./Release-cheatsheet)
 
 ### Other useful documents
 
