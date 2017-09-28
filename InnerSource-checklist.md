@@ -17,14 +17,15 @@
     + [1.5.1. Joining the discussion](#151-joining-the-discussion)
     + [1.5.2. Do developers know how to use the tools?](#152-do-developers-know-how-to-use-the-tools)
 - [2. Repository](#2-repository)
-  * [2.1. Are ancillary resources set up, such as the following?](#21-are-ancillary-resources-set-up-such-as-the-following)
-  * [2.2. Are the following files in place?](#22-are-the-following-files-in-place)
-    + [2.2.1. `README.md`](#221-readmemd)
-    + [2.2.2. `CONTRIBUTING.md`](#222-contributingmd)
+  * [2.1. Resources, tools, and technologies for facilitating collaboration](#21-resources-tools-and-technologies-for-facilitating-collaboration)
+  * [2.2. Documentation-as-a-Service](#22-documentation-as-a-service)
+    + [2.2.1. `README.md`: the product repository's homepage](#221-readmemd-the-product-repositorys-homepage)
+    + [2.2.2. `CONTRIBUTING.md`: the collaboration instruction manual](#222-contributingmd-the-collaboration-instruction-manual)
       - [2.2.2.1. Required](#2221-required)
       - [2.2.2.2. Optional](#2222-optional)
-    + [2.2.3. `HELPWANTED.md`](#223-helpwantedmd)
-    + [2.2.4. `GETTINGSTARTED.md`](#224-gettingstartedmd)
+    + [2.2.3. `CODE_OF_CONDUCT.md`: community norms for respectful collaboration](#223-code_of_conductmd-community-norms-for-respectful-collaboration)
+    + [2.2.4. `HELPWANTED.md`](#224-helpwantedmd)
+    + [2.2.5. `GETTINGSTARTED.md`](#225-gettingstartedmd)
 - [3. Tools](#3-tools)
 - [4. Logistics](#4-logistics)
 - [5. Product owners](#5-product-owners)
@@ -119,7 +120,11 @@ at InnerSource?
 - [ ] The value of having teams remove their own external blockers and bottlenecks
 - [ ] The value of a more interconnected organization
 - [ ] The value of having advanced team members that have a deeper understanding of many arms of the codebase
-- [ ] How InnerSource encourages basic good practice and helps develop and spread even better coding and development practices —How InnerSource increases the learning and development of individual developers —Are they willing to support flexible work requirements and time spent on cross-departmental contributions?
+- [ ] How InnerSource encourages basic good practice and helps develop and spread even better coding and development practices
+
+**How InnerSource increases the learning and development of individual developers**
+
+- [ ] Are they willing to support flexible work requirements and time spent on cross-departmental contributions?
 - [ ] Can they accept experimentation, failure, and repositioning?
 - [ ] Are they willing to support a path for career advancement that does not require management?
 - [ ] Does the executive team support the initiative?
@@ -176,16 +181,23 @@ InnerSource?
 
 ## 2. Repository
 
-### 2.1. Are ancillary resources set up, such as the following?
+### 2.1. Resources, tools, and technologies for facilitating collaboration
 
 - [ ] Documentation
-- [ ] Discussion forum
-- [ ] Bug tracker
+- [ ] Discussion forum(s)
+- [ ] Defect tracker
 - [ ] Wiki
+- [ ] ChatOps
 
-### 2.2. Are the following files in place?
+### 2.2. Documentation-as-a-Service
+> **Good documentation invites people to interact with your product.**
+>
+> InnerSource product delivery teams depend on asynchronous, geographically dispersed contributions. [GitHub’s 2017 Open Source Survey](http://opensourcesurvey.org/2017/) showed incomplete or confusing documentation is the biggest problem for open source users. Succinct "instruction manuals" are therefore essential for InnerSource consumption, collaboration, and discovery via search engines.
 
-#### 2.2.1. `README.md`
+#### 2.2.1. `README.md`: the product repository's homepage
+>  The README is the instruction manual that welcomes new community members to the project. It explains why the project is useful and how to get started.
+>
+> Eghbal, et. al. (n.d.). [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project). Retrieved August 30, 2017.
 
 - [ ] Product name
 - [ ] Any earlier names and codenames for this product
@@ -200,7 +212,10 @@ InnerSource?
 - [ ] Location of discussion forum
 - [ ] Location of other repositories (Examples: JIRA, Rally, Confluence)
 
-#### 2.2.2. `CONTRIBUTING.md`
+#### 2.2.2. `CONTRIBUTING.md`: the collaboration instruction manual
+> Whereas READMEs help people use the project, contributing docs help people contribute to the project. It explains what types of contributions are needed and how the process works. While not every project has a CONTRIBUTING file, its presence signals that this is a welcoming project to contribute to.
+>
+> Eghbal, et. al. (n.d.). [How to Contribute to Open Source](https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project). Retrieved August 30, 2017
 
 ##### 2.2.2.1. Required
 
@@ -227,13 +242,16 @@ InnerSource?
 - [ ] Helpful links, information, and documentation
 - [ ] When the repositories will be closed to contributions
 
-#### 2.2.3. `HELPWANTED.md`
+#### 2.2.3. `CODE_OF_CONDUCT.md`: community norms for respectful collaboration
+
+
+#### 2.2.4. `HELPWANTED.md`
 
 - [ ] Can be initially empty
 - [ ] Can link to a forum where requests and offers are posted
 - [ ] Can contain a list of requests and offers
 
-#### 2.2.4. `GETTINGSTARTED.md`
+#### 2.2.5. `GETTINGSTARTED.md`
 
 - [ ] Whatever a contributor might need to get the app up and running to begin coding
 - [ ] Can be filled in by an intern, or after some contributors get started, based on feedback about what would have been helpful to them to get started
