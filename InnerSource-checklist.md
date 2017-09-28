@@ -1,5 +1,3 @@
-# InnerSource checklist
-
 ## Table of contents
 
 <!-- toc -->
