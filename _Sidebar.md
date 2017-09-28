@@ -17,6 +17,7 @@
 
 * [`CHANGELOG`][boilerplate-changelog-url]<br><small>Summarize changes over time.
 * [`Individual CLA`][boilerplate-cla-individual-url]<br><small>Avoid legal disputes with contributors over origin of ownership or respective rights.
+* [InnerSource checklist][inner-source-checklist]<br>Are you ready?
 * [Pre-release checklist][boilerplate-pre-release-checklist-url]<br>Prevent defective or incomplete releases
 * [Version Control by Example][version-control-example-url]<br>Excellent, accessible history as well as compare and contrast of Centralized vs. Distributed version control systems.
 * [Why open source?][wiki-why-open-source-url]<br><small>Measuring open source community ROI.
@@ -31,6 +32,7 @@
 [boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST
 [boilerplate-readme-url]: README
 [choose-a-license-url]: https://choosealicense.com/
+[inner-source-checklist]: InnerSource-checklist
 [inner-source-commons-url]: http://paypal.github.io/InnerSourceCommons/
 [paypal-inner-source-patterns-repo-url]: https://github.com/paypal/InnerSourcePatterns
 [version-control-example-url]: http://ericsink.com/vcbe/html/index.html
