@@ -12,7 +12,8 @@
   * [1.4. Company](#14-company)
     + [1.4.1. CxO-level executives](#141-cxo-level-executives)
     + [1.4.2. Human resources](#142-human-resources)
-    + [1.4.3. Organizational setup: central coordinating team](#143-organizational-setup-central-coordinating-team)
+      - [1.4.2.1. Recognition and rewards](#1421-recognition-and-rewards)
+    + [1.4.3. Organizational structure: the central coordinating team](#143-organizational-structure-the-central-coordinating-team)
   * [1.5. Developers](#15-developers)
     + [1.5.1. Joining the discussion](#151-joining-the-discussion)
     + [1.5.2. Do developers know how to use the tools?](#152-do-developers-know-how-to-use-the-tools)
@@ -37,17 +38,21 @@
 ## 1. Readiness
 
 ### 1.1. Personal
+> Ensure each participant is aware of their motivations, biases, and the skills required to support an InnerSource product.
+
 - [ ] Do you believe this is a viable strategy for your company, or are you just doing it out of ideological commitment and idealism?
 - [ ] Do you understand the changes required to be successful
 at InnerSource?
 - [ ] Are you skillful at presenting ideas to others, listening to their concerns, and finding common ground without bias?
 
 ### 1.2. Product
+> How to select (or reject) a product for InnerSource sponsorship.
 
 - [ ] Does this product matter to the company?
 - [ ] Is it likely to survive strategy changes?
 
 #### 1.2.1. Appropriateness
+> Is the product appropriate for InnerSource?
 
 - [ ] Is this product likely to be interesting to developers outside the original development team?
 - [ ] Is it currently or could it be used widely by other teams in the company who depend on it?
@@ -57,17 +62,20 @@ at InnerSource?
 - [ ] Would outside developers respond to appeals to contribute?
 
 #### 1.2.2. Code maturity
+> Be sure your product's architecture and design is easy to understand and change.
 
 - [ ] Is the product modular enough to make changes easy and safe to make?
 - [ ] Is the code well documented?
 
 #### 1.2.3. Existing process
+> InnerSource can only be sustained with solid DevSecOps.
 
 - [ ] Can releases be made frequently?
 - [ ] Is continuous testing and integration in place?
 - [ ] Is all of the code stored in a version control repository such as GitHub that makes branches, pull requests, and integration easy?
 
 ### 1.3. Team
+> InnerSource teams must be open to outside criticism and able to provide constructive, polite criticism themselves.
 
 **Are team members ready for the challenges of InnerSource?**
 
@@ -112,17 +120,21 @@ at InnerSource?
 - [ ] Is there a recorded mechanism for discussion so that all Guest Contributor questions and internal team decisions are searchable by incoming Guest Contributors? (Examples: Slack, online forum)
 
 ### 1.4. Company
+> InnerSource initiatives can wither and die without leadership's support.
 
 #### 1.4.1. CxO-level executives
+> **Ensure that executives understand the purpose and value of InnerSource.**
 
-- [ ] Do the executives understand the purpose and value of running a product as InnerSource?
-- [ ] The value of spreading tribal knowledge across the organization
-- [ ] The value of having teams remove their own external blockers and bottlenecks
-- [ ] The value of a more interconnected organization
-- [ ] The value of having advanced team members that have a deeper understanding of many arms of the codebase
-- [ ] How InnerSource encourages basic good practice and helps develop and spread even better coding and development practices
+**InnerSource encourages basic good practice and helps develop and spread better coding and development practices.**
 
-**How InnerSource increases the learning and development of individual developers**
+Our executives understand and promote the value of:
+
+- [ ] Spreading tribal knowledge across the organization
+- [ ] Having teams remove their own external blockers and bottlenecks
+- [ ] A more interconnected organization
+- [ ] Having advanced team members with a deeper understanding of many arms of the codebase
+
+**InnerSource increases the learning and development of individual developers.**
 
 - [ ] Are they willing to support flexible work requirements and time spent on cross-departmental contributions?
 - [ ] Can they accept experimentation, failure, and repositioning?
@@ -132,13 +144,17 @@ at InnerSource?
 - [ ] Are the company’s vision and mission relevant, up-to-date, clear, respected, and followed?
 
 #### 1.4.2. Human resources
+> Effective HR partnerships help formalize and measure InnerSource competencies throughout the Enterprise.
 
-- [ ] Are there rewards and criteria for promotions based on InnerSource values?
+##### 1.4.2.1. Recognition and rewards
+> Are there rewards and criteria for promotions based on InnerSource values?
+
 - [ ] Rewards for people who contribute to products in other departments
 - [ ] Rewards for developers who handle contributions from other departments (TCs)
 - [ ] Need path for advancement that respects community role and does not require moving into management
 
-#### 1.4.3. Organizational setup: central coordinating team
+#### 1.4.3. Organizational structure: the central coordinating team
+> The Central Coordinating Team evaluates products
 
 - [ ] Is the team set up?
 - [ ] Is it ready to communicate with products interested in going InnerSource?
