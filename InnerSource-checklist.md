@@ -40,84 +40,86 @@
 ### 1.1. Personal
 > Ensure each participant is aware of their motivations, biases, and the skills required to support an InnerSource product.
 
-- [ ] Do you believe this is a viable strategy for your company, or are you just doing it out of ideological commitment and idealism?
-- [ ] Do you understand the changes required to be successful
+- [ ] **Motivations:** Do you believe this is a viable strategy for your company, or are you just doing it out of ideological commitment and idealism?
+- [ ] **Comprehension:** Do you understand the changes required to be successful
 at InnerSource?
-- [ ] Are you skillful at presenting ideas to others, listening to their concerns, and finding common ground without bias?
+- [ ] **Empathy:** Are you skillful at presenting ideas to others, listening to their concerns, and finding common ground without bias?
 
 ### 1.2. Product
 > How to select (or reject) a product for InnerSource sponsorship.
 
-- [ ] Does this product matter to the company?
-- [ ] Is it likely to survive strategy changes?
+- [ ] **Value:** Does this product matter to the company?
+- [ ] **Longevity:** Is it likely to survive strategy changes?
 
 #### 1.2.1. Appropriateness
 > Is the product appropriate for InnerSource?
 
-- [ ] Is this product likely to be interesting to developers outside the original development team?
-- [ ] Is it currently or could it be used widely by other teams in the company who depend on it?
-- [ ] Will it benefit from being extended by outsiders in ways that the original team could not anticipate?
-- [ ] Could the product benefit from having other teams contribute bug fixes and refactoring work?
-- [ ] Could outside developers contribute useful code or suggestions?
-- [ ] Would outside developers respond to appeals to contribute?
+- [ ] **Appeal:** Is this product likely to be interesting to developers outside the original development team?
+- [ ] **Usefulness:** Is it currently or could it be used widely by other teams in the company who depend on it?
+- [ ] **Extendibility:** Will it benefit from being extended by outsiders in ways that the original team could not anticipate?
+- [ ] **Stability:** Could the product benefit from having other teams contribute bug fixes and refactoring work?
+- [ ] **Beneficence:** Could outside developers contribute useful code or suggestions?
+- [ ] **Audience:** Would outside developers respond to appeals to contribute?
 
 #### 1.2.2. Code maturity
 > Be sure your product's architecture and design is easy to understand and change.
 
-- [ ] Is the product modular enough to make changes easy and safe to make?
-- [ ] Is the code well documented?
+- [ ] **Modularity:** Is the product modular enough to make changes easy and safe to make?
+- [ ] **Documentation:** Is the code well documented?
 
 #### 1.2.3. Existing process
 > InnerSource can only be sustained with solid DevSecOps.
 
-- [ ] Can releases be made frequently?
-- [ ] Is continuous testing and integration in place?
-- [ ] Is all of the code stored in a version control repository such as GitHub that makes branches, pull requests, and integration easy?
+- [ ] **Deliverable:** Can releases be made frequently?
+- [ ] **Continuous Integration:** Is continuous testing and integration in place?
+- [ ] **Version Control:** Is all of the code stored in a version control repository such as GitHub that makes branches, pull requests, and integration easy?
 
 ### 1.3. Team
 > InnerSource teams must be open to outside criticism and able to provide constructive, polite criticism themselves.
 
 **Are team members ready for the challenges of InnerSource?**
 
-- [ ] Accepting code and changes to their code from outsiders
-- [ ] Being responsible for less-than-perfect code contributed by outsiders
-- [ ] Having outsiders see their less-than-perfect code
-- [ ] Having to conduct conversations that are sometimes difficult with outsiders about accepting and rejecting their contributions
-- [ ] Mentoring and/or learning to mentor contributors
+- [ ] **Reception:** Accepting code and changes to their code from outsiders
+- [ ] **Responsibility:** Being responsible for less-than-perfect code contributed by outsiders
+- [ ] **Humility:** Having outsiders see their less-than-perfect code
+- [ ] **Congeniality:** Having to conduct conversations that are sometimes difficult with outsiders about accepting and rejecting their contributions
+- [ ] **Mentorship:** Mentoring and/or learning to mentor contributors
 
 **Do team members understand the requirements of running an InnerSource product? (It helps if members have participated on open source products.)**
 
-- [ ] Creating and maintaining documentation for guest contributors
-- [ ] Willingness to participate in forums and answer questions patiently
-- [ ] Using forums, which provide a historical record everyone can see, instead of hallway conversations (optionally, using a scribe to make notes during live meetings, just as long as all of the decisions and explanations for those decisions are documented)
-- [ ] Willingness to do code reviews of outside submissions
-- [ ] Maintaining the bug tracker
-- [ ] Taking a turn in the role of TC
+- [ ] **Documentation-as-a-Service:** Creating and maintaining documentation for guest contributors
+- [ ] **Accessibility:** Willingness to participate in forums and answer questions patiently
+- [ ] **Publicity:** Using forums, which provide a historical record everyone can see, instead of hallway conversations (optionally, using a scribe to make notes during live meetings, just as long as all of the decisions and explanations for those decisions are documented)
+- [ ] **Engagement:** Willingness to do code reviews of outside submissions
+- [ ] **Diligence:** Maintaining the bug tracker
+- [ ] **Availability:** Taking a turn in the role of TC
 
 **Have you chosen TCs who understand and have agreed to their responsibilities?**
 
-- [ ] Write and maintain the `CONTRIBUTING.md` file in GitHub
-- [ ] Review incoming code (pull requests)
-- [ ] Mentor guest contributors
-- [ ] Merge pull requests
-- [ ] Take the lead on refactoring and modularization
-- [ ] Participate and answer questions on discussion lists
-- [ ] Send announcements
-- [ ] Watch for and suggest opportunities for collaboration
+- [ ] **Instructions:** Write and maintain the `CONTRIBUTING.md` file in GitHub
+- [ ] **Pull Requests:** Review incoming code (pull requests)
+- [ ] **Mentorship:** Mentor guest contributors
+- [ ] **Merges:** Merge pull requests
+- [ ] **Refactoring:** Take the lead on refactoring and modularization
+- [ ] **Participation:** Participate and answer questions on discussion lists
+- [ ] **Communications:** Send announcements
+- [ ] **Collaboration:** Watch for and suggest opportunities for collaboration
 
 **Do they understand the potential rewards (intrinsic and job-related) of this position?**
 
-- [ ] Develop deeper understanding of the codebase
-- [ ] Improve the quality of your team’s code
-- [ ] Improve the quality of code within the organization as a whole with better integrations
-- [ ] Learn and grow as a developer by seeing many incoming code examples
-- [ ] Understand how to better refactor and modularize code to encourage external contributions
--  [ ] Develop interpersonal and leadership skills through mentoring and negotiation with guest contributors
-- [ ] Have they been given leeway to do things not previously in their job descriptions?
-- [ ] Is time set aside in team members’ work schedules for these new responsibilities?
-- [ ] Are team members trained to handle these responsibilities?
-- [ ] Is there a mechanism for making announcements that anyone in the organization can follow and search? (Examples: Slack, email)
-- [ ] Is there a recorded mechanism for discussion so that all Guest Contributor questions and internal team decisions are searchable by incoming Guest Contributors? (Examples: Slack, online forum)
+- [ ] **Education:** Develop deeper understanding of the codebase
+- [ ] **Quality Assurance:** Improve the quality of your team’s code
+- [ ] **Integration:** Improve the quality of code within the organization as a whole with better integrations
+- [ ] **Growth:** Learn and grow as a developer by seeing many incoming code examples
+- [ ] **Refactoring and Modularity:** Understand how to better refactor and modularize code to encourage external contributions
+-  [ ] **Leadership and Empathy:** Develop interpersonal and leadership skills through mentoring and negotiation with guest contributors
+
+**Have team members been given leeway to do things not previously in their job descriptions?**
+
+- [ ] **Time:** Is time set aside in team members’ work schedules for these new responsibilities?
+- [ ] **Training:** Are team members trained to handle these responsibilities?
+- [ ] **Communications:** Is there a mechanism for making announcements that anyone in the organization can follow and search? (Examples: Slack, email)
+- [ ] **Knowledge Share:** Is there a recorded mechanism for discussion so that all Guest Contributor questions and internal team decisions are searchable by incoming Guest Contributors? (Examples: Slack, online forum)
 
 ### 1.4. Company
 > InnerSource initiatives can wither and die without leadership's support.
