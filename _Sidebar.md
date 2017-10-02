@@ -8,20 +8,23 @@
 
 ### How-to articles
 
-* [InnerSource Commons][inner-source-commons-url]<br>InnerSource applies the lessons of Open Source to all software engineering, using collaboration and transparency to increase quality, speed, and developer joy.
-* [`paypal/InnerSourcePatterns`][paypal-inner-source-patterns-repo-url]<br>Proven approaches that can guide you through applying open source best practices within your organization.
+* [InnerSource Commons][inner-source-commons-url]
+* [`paypal/InnerSourcePatterns`][paypal-inner-source-patterns-repo-url]
 * [Submit a PR that adds community-standard docs][wiki-how-to-submit-pr-url]
 * [Release cheatsheet](./Release-cheatsheet)
 
 ### Other useful documents
 
-* [`CHANGELOG`][boilerplate-changelog-url]<br><small>Summarize changes over time.
-* [`Individual CLA`][boilerplate-cla-individual-url]<br><small>Avoid legal disputes with contributors over origin of ownership or respective rights.
-* [InnerSource checklist][inner-source-checklist]<br>Are you ready?
-* [Pre-release checklist][boilerplate-pre-release-checklist-url]<br>Prevent defective or incomplete releases
-* [Version Control by Example][version-control-example-url]<br>Excellent, accessible history as well as compare and contrast of Centralized vs. Distributed version control systems.
-* [Why open source?][wiki-why-open-source-url]<br><small>Measuring open source community ROI.
+* [`CHANGELOG`][boilerplate-changelog-url]
+* [`Individual CLA`][boilerplate-cla-individual-url]
+* [**InnerSource checklist**][inner-source-checklist]<br>Are you ready?
+* [Pre-release checklist][boilerplate-pre-release-checklist-url]
+* [Version Control by Example][version-control-example-url]
+* [Why open source?][wiki-why-open-source-url]
 
+### To be pondered...
+
+* [Code of Merit][code-of-merit-url]
 
 
 [icon-home-25-image]: img-home-25.png
@@ -32,6 +35,7 @@
 [boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST
 [boilerplate-readme-url]: README
 [choose-a-license-url]: https://choosealicense.com/
+[code-of-merit-url]: https://github.com/rosarior/Code-of-Merit/blob/master/CODE_OF_MERIT.md
 [inner-source-checklist]: InnerSource-checklist
 [inner-source-commons-url]: http://paypal.github.io/InnerSourceCommons/
 [paypal-inner-source-patterns-repo-url]: https://github.com/paypal/InnerSourcePatterns
