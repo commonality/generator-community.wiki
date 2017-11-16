@@ -66,7 +66,7 @@ In order to _build community_, people need to know how you manage usage and cont
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
 
-[![Boilerplate README raw markdown link][icon-markdown-image] `README.md` <small>(raw markdown)</small>][boilerplate-readme-url]<br>
+[![Boilerplate README raw markdown link][icon-markdown-image] `README` <small>(raw markdown)</small>][boilerplate-readme-url]<br>
 [![Boilerplate "read me" page][icon-webpage-image] `README` <small>(browser-friendly)</small>](README)
 
 #### 2.1.1. Tools
@@ -94,7 +94,7 @@ In order to _build community_, people need to know how you manage usage and cont
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
 
-[![Boilerplate "code of conduct" raw markdown link][icon-markdown-image] `CODE_OF_CONDUCT.md` <small>(raw markdown)</small>][boilerplate-code-of-conduct-url]<br>
+[![Boilerplate "code of conduct" raw markdown link][icon-markdown-image] `CODE_OF_CONDUCT` <small>(raw markdown)</small>][boilerplate-code-of-conduct-url]<br>
 [![Boilerplate "code of conduct" page][icon-webpage-image] `CODE_OF_CONDUCT` <small>(browser-friendly)</small>](CODE_OF_CONDUCT)
 
 [Contributor Covenant: A Code of Conduct for Open Source Projects][offsite-contributor-code-conduct-url]
@@ -104,7 +104,7 @@ In order to _build community_, people need to know how you manage usage and cont
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
 
-[![Boilerplate "contributing guidelines" raw markdown link][icon-markdown-image] `CONTRIBUTING.md` <small>(raw markdown)</small>][boilerplate-contributing-url]<br>
+[![Boilerplate "contributing guidelines" raw markdown link][icon-markdown-image] `CONTRIBUTING` <small>(raw markdown)</small>][boilerplate-contributing-url]<br>
 [![Boilerplate code of conduct page][icon-webpage-image] `CONTRIBUTING` <small>(browser-friendly)</small>](CONTRIBUTING)
 
 #### 2.3.1. Tools
@@ -134,10 +134,10 @@ In order to _build community_, people need to know how you manage usage and cont
 >
 > This is a curated list of templates that can offer inspiration for your project. An awesome template is one that informs contributors how to proceed in a very detailed or unique way.
 
-  GitHub repositories support `ISSUE_TEMPLATE.md` and `PULL_REQUEST_TEMPLATE.md` files, which allow you to customize the markdown that appears when contributors create a new Issue or Pull Request.
+  GitHub repositories support `ISSUE_TEMPLATE` and `PULL_REQUEST_TEMPLATE` files, which allow you to customize the markdown that appears when contributors create a new Issue or Pull Request.
 
-  [:octocat: Creating an issue template for your repository][offsite-creating-issue-template-url] (__`ISSUE_TEMPLATE.md`__).<br>
-  [:octocat: Creating a pull request template for your repository][offsite-creating-pr-template-url] (__`PULL_REQUEST_TEMPLATE.md`__).
+  [:octocat: Creating an issue template for your repository][offsite-creating-issue-template-url] (__`ISSUE_TEMPLATE`__).<br>
+  [:octocat: Creating a pull request template for your repository][offsite-creating-pr-template-url] (__`PULL_REQUEST_TEMPLATE`__).
 
 #### 2.5.2. `CHANGELOGs`
 
@@ -242,11 +242,11 @@ $ yo community:gh-templates --pr
 
 
 [boilerplate-changelog-url]: CHANGELOG
-[boilerplate-cla-individual-url]: CLA_INDIVIDUAL.md
-[boilerplate-code-of-conduct-url]: CODE_OF_CONDUCT.md
-[boilerplate-contributing-url]: CONTRIBUTING.md
-[boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST.md
-[boilerplate-readme-url]: README.md
+[boilerplate-cla-individual-url]: CLA_INDIVIDUAL
+[boilerplate-code-of-conduct-url]: CODE_OF_CONDUCT
+[boilerplate-contributing-url]: CONTRIBUTING
+[boilerplate-pre-release-checklist-url]: PRE_RELEASE_CHECKLIST
+[boilerplate-readme-url]: README
 [choose-a-license-url]: https://choosealicense.com/
 [cli-generator-contributing-url]: https://github.com/generate/generate-contributing
 [cli-readme-badges-url]: https://github.com/greybax/generator-badges#readme
@@ -278,15 +278,15 @@ $ yo community:gh-templates --pr
 [offsite-awesome-readme-repo-url]: https://github.com/matiassingers/awesome-readme
 [offsite-awesome-repo-image]: https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg
 [offsite-building-community-url]: http://opensourcesurvey.org/2017/
-[offsite-contributing-atom-url]: https://github.com/atom/atom/blob/master/CONTRIBUTING.md
+[offsite-contributing-atom-url]: https://github.com/atom/atom/blob/master/CONTRIBUTING
 [offsite-contributor-code-conduct-url]: https://www.contributor-covenant.org
 [offsite-creating-issue-template-url]: https://help.github.com/articles/creating-an-issue-template-for-your-repository/
 [offsite-creating-pr-template-url]: https://help.github.com/articles/creating-a-pull-request-template-for-your-repository/
-[offsite-emberjs-contributing-url]: https://github.com/emberjs/ember.js/blob/master/CONTRIBUTING.md
+[offsite-emberjs-contributing-url]: https://github.com/emberjs/ember.js/blob/master/CONTRIBUTING
 [offsite-open-source-template-url]: https://github.com/davidbgk/open-source-template/
 [offsite-quality-docs-url]: https://github.com/sparkartgroup/quality-docs
 [offsite-react-contribution-guide-url]: https://facebook.github.io/react/contributing/how-to-contribute.html
-[offsite-standard-readme-spec-url]: https://github.com/RichardLitt/standard-readme/blob/master/spec.md
+[offsite-standard-readme-spec-url]: https://github.com/RichardLitt/standard-readme/blob/master/spec
 [offsite-standard-readme-url]: https://github.com/RichardLitt/standard-readme
 [product-logo-image]: ./logo-commonalaxy.png
-[product-repo-readme-url]: README.md
+[product-repo-readme-url]: README
