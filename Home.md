@@ -1,49 +1,49 @@
 [![Product logo][product-logo-image]][product-repo-readme-url]
-> `generator-community` will ultimately generate a `README`, `CODE_OF_CONDUCT`, `CONTRIBUTING`, and `LICENSE` file based on guided questions and answers about your product. This Wiki provides links to good examples of these files, which the generator will "mine" for copy.
+> `generator-community` creates `README`, `CODE_OF_CONDUCT`, and `LICENSE` files based on guided questions and answers about your product. (It will so generate `CONTRIBUTING` documents, too.) This Wiki provides links to good examples of these files, and which `generator-community` has "mined" to help you create best-of-breed instructions for product consumption and collaboration.
 
 ## Table of contents
 
 <!-- toc -->
 
-- [1. Inner and open source __success factors__](#1-inner-and-open-source-__success-factors__)
-  * [1.1. __Usage:__ make it easy for someone to __consume__ your product](#11-__usage__-make-it-easy-for-someone-to-__consume__-your-product)
-  * [1.2. __Collaboration:__ clearly explain how to __contribute__](#12-__collaboration__-clearly-explain-how-to-__contribute__)
-  * [1.3. __Communication:__ document your usage and contribution guidelines](#13-__communication__-document-your-usage-and-contribution-guidelines)
-- [2. __Recommended community standards__ for Git repositories](#2-__recommended-community-standards__-for-git-repositories)
-  * [2.1. __`README`:__ getting started for Consumers and Contributors](#21-__readme__-getting-started-for-consumers-and-contributors)
+- [1. Inner and open source **success factors**](#1-inner-and-open-source-**success-factors**)
+  * [1.1. **Usage:** make it easy for someone to **consume** your product](#11-**usage**-make-it-easy-for-someone-to-**consume**-your-product)
+  * [1.2. **Collaboration:** clearly explain how to **contribute**](#12-**collaboration**-clearly-explain-how-to-**contribute**)
+  * [1.3. **Communication:** document your usage and contribution guidelines](#13-**communication**-document-your-usage-and-contribution-guidelines)
+- [2. **Recommended community standards** for Git repositories](#2-**recommended-community-standards**-for-git-repositories)
+  * [2.1. **`README`:** getting started for Consumers and Contributors](#21-**readme**-getting-started-for-consumers-and-contributors)
     + [2.1.1. Tools](#211-tools)
     + [2.1.2. Exemplary `READMEs`](#212-exemplary-readmes)
-  * [2.2. __`CODE_OF_CONDUCT`:__ create a positive social atmosphere for your community](#22-__code_of_conduct__-create-a-positive-social-atmosphere-for-your-community)
-  * [2.3. __`CONTRIBUTING`:__ collaboration guidelines](#23-__contributing__-collaboration-guidelines)
+  * [2.2. **`CODE_OF_CONDUCT`:** create a positive social atmosphere for your community](#22-**code_of_conduct**-create-a-positive-social-atmosphere-for-your-community)
+  * [2.3. **`CONTRIBUTING`:** collaboration guidelines](#23-**contributing**-collaboration-guidelines)
     + [2.3.1. Tools](#231-tools)
     + [2.3.2. Exemplary contributing guides](#232-exemplary-contributing-guides)
-  * [2.4. __`LICENSE`:__ define what people can and can’t do with with __open__ source software](#24-__license__-define-what-people-can-and-cant-do-with-with-__open__-source-software)
+  * [2.4. **`LICENSE`:** define what people can and can’t do with with **open** source software](#24-**license**-define-what-people-can-and-cant-do-with-with-**open**-source-software)
   * [2.5. Other useful repository documents](#25-other-useful-repository-documents)
     + [2.5.1. Issue and Pull Request templates :octocat:](#251-issue-and-pull-request-templates-octocat)
     + [2.5.2. `CHANGELOGs`](#252-changelogs)
     + [2.5.3. Checklists](#253-checklists)
     + [2.5.4. Contributor license agreements](#254-contributor-license-agreements)
 - [3. `generator-community's` product delivery roadmap](#3-generator-communitys-product-delivery-roadmap)
-  * [3.1. __MVP1__: `README` sub-generator](#31-__mvp1__-readme-sub-generator)
-  * [3.2. __MVP2__: Code Of Conduct sub-generator](#32-__mvp2__-code-of-conduct-sub-generator)
-  * [3.3. __MVP3__: Contributing Guidelines sub-generator](#33-__mvp3__-contributing-guidelines-sub-generator)
-  * [3.4. __MVP4__: License and CLA sub-generators](#34-__mvp4__-license-and-cla-sub-generators)
-  * [3.5. __MVP5__: GitHub Issue and PR templates sub-generators](#35-__mvp5__-github-issue-and-pr-templates-sub-generators)
+  * [3.1. **MVP1**: `README` sub-generator](#31-**mvp1**-readme-sub-generator)
+  * [3.2. **MVP2**: Code Of Conduct sub-generator](#32-**mvp2**-code-of-conduct-sub-generator)
+  * [3.3. **MVP3**: Contributing Guidelines sub-generator](#33-**mvp3**-contributing-guidelines-sub-generator)
+  * [3.4. **MVP4**: License and CLA sub-generators](#34-**mvp4**-license-and-cla-sub-generators)
+  * [3.5. **MVP5**: GitHub Issue and PR templates sub-generators](#35-**mvp5**-github-issue-and-pr-templates-sub-generators)
 
 <!-- tocstop -->
 
 <!-- tocend -->
 
-## 1. Inner and open source __success factors__
+## 1. Inner and open source **success factors**
 > ![Quote][icon-quote-left] [GitHub’s 2017 Open Source Survey][offsite-building-community-url] showed incomplete or confusing documentation is the biggest problem for open source users. Good documentation invites people to interact with your project. Eventually, someone will open an issue or pull request. Use these interactions as opportunities to move them down the funnel.
 >
 > Building Welcoming Communities. (n.d.). Retrieved August 31, 2017, from https://opensource.guide/building-community/
 
-### 1.1. __Usage:__ make it easy for someone to __consume__ your product
+### 1.1. **Usage:** make it easy for someone to **consume** your product
 
 In order to _use_ your inner or open source product, people need to be able to _discover_ and _assess_ your product's value. Since search engines are optimized for natural human language, your product's repository should have an well-documented "home" page called the `README`.
 
-### 1.2. __Collaboration:__ clearly explain how to __contribute__
+### 1.2. **Collaboration:** clearly explain how to **contribute**
 
 In order to _contribute_ to your inner or open source product, people need to understand
 
@@ -52,16 +52,16 @@ In order to _contribute_ to your inner or open source product, people need to un
  * The conduct you expect from participants, and
  * The legal protections that your open source product provides.
 
-### 1.3. __Communication:__ document your usage and contribution guidelines
+### 1.3. **Communication:** document your usage and contribution guidelines
 
 In order to _build community_, people need to know how you manage usage and contributions. Community standards&mdash;in the form of four documents&mdash;have emerged to help you do just that.
 
-## 2. __Recommended community standards__ for Git repositories
+## 2. **Recommended community standards** for Git repositories
 > ![Add these docs][icon-markdown-add-image]
 >
 > Before you launch your own open source or inner source product, add these three markdown documents to your product repository and edit their contents to match your product delivery model: they're crucial for building and sustaining a community users, contributors, and product evangelists.
 
-### 2.1. __`README`:__ getting started for Consumers and Contributors
+### 2.1. **`README`:** getting started for Consumers and Contributors
 > ![Quote][icon-quote-left] The `README` is the instruction manual that welcomes new community members to the project. It explains why the project is useful and how to get started.
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
@@ -80,7 +80,7 @@ In order to _build community_, people need to know how you manage usage and cont
 
 #### 2.1.2. Exemplary `READMEs`
 
- * [![Awesome][offsite-awesome-repo-image] __Awesome README__][offsite-awesome-readme-repo-url]:
+ * [![Awesome][offsite-awesome-repo-image] **Awesome README**][offsite-awesome-readme-repo-url]:
     > A curated list of awesome READMEs.
 
  * [Art of README][offiste-art-readme-url]
@@ -89,7 +89,7 @@ In order to _build community_, people need to know how you manage usage and cont
  * [`standard-readme` Specification][offsite-standard-readme-spec-url]
  * [`quality-docs`][offsite-quality-docs-url] is not specifically related to READMEs, but purports to be "A CLI tool to evaluate the quality of writing in your project's markdown files."
 
-### 2.2. __`CODE_OF_CONDUCT`:__ create a positive social atmosphere for your community
+### 2.2. **`CODE_OF_CONDUCT`:** create a positive social atmosphere for your community
 > ![Quote][icon-quote-left] The code of conduct sets ground rules for participants’ behavior associated and helps to facilitate a friendly, welcoming environment. While not every project has a `CODE_OF_CONDUCT` file, its presence signals that this is a welcoming project to contribute to.
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
@@ -99,7 +99,7 @@ In order to _build community_, people need to know how you manage usage and cont
 
 [Contributor Covenant: A Code of Conduct for Open Source Projects][offsite-contributor-code-conduct-url]
 
-### 2.3. __`CONTRIBUTING`:__ collaboration guidelines
+### 2.3. **`CONTRIBUTING`:** collaboration guidelines
 > ![Quote][icon-quote-left] Whereas `READMEs` help people _use_ the project, contributing docs help people _contribute_ to the project. It explains what types of contributions are needed and how the process works. While not every project has a `CONTRIBUTING` file, its presence signals that this is a welcoming project to contribute to.
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
@@ -120,7 +120,7 @@ In order to _build community_, people need to know how you manage usage and cont
 1. [Guide to Idiomatic Contributing][idiomatic-contributing-url]
 1. [React's "How to contribute"][offsite-react-contribution-guide-url] :star2:
 
-### 2.4. __`LICENSE`:__ define what people can and can’t do with with __open__ source software
+### 2.4. **`LICENSE`:** define what people can and can’t do with with **open** source software
 > ![Quote][icon-quote-left] By definition, every open source project must have an open source license. If the project does not have a license, it is not open source.
 >
 > Eghbal, et. al. (n.d.). How to Contribute to Open Source. Retrieved August 30, 2017, from https://opensource.guide/how-to-contribute/#anatomy-of-an-open-source-project
@@ -130,14 +130,14 @@ In order to _build community_, people need to know how you manage usage and cont
 ### 2.5. Other useful repository documents
 
 #### 2.5.1. Issue and Pull Request templates :octocat:
-> [![Awesome][offsite-awesome-repo-image] __Awesome GitHub Issues & PRs Templates__][offsite-awesome-github-templates-url]
+> [![Awesome][offsite-awesome-repo-image] **Awesome GitHub Issues & PRs Templates**][offsite-awesome-github-templates-url]
 >
 > This is a curated list of templates that can offer inspiration for your project. An awesome template is one that informs contributors how to proceed in a very detailed or unique way.
 
   GitHub repositories support `ISSUE_TEMPLATE` and `PULL_REQUEST_TEMPLATE` files, which allow you to customize the markdown that appears when contributors create a new Issue or Pull Request.
 
-  [:octocat: Creating an issue template for your repository][offsite-creating-issue-template-url] (__`ISSUE_TEMPLATE`__).<br>
-  [:octocat: Creating a pull request template for your repository][offsite-creating-pr-template-url] (__`PULL_REQUEST_TEMPLATE`__).
+  [:octocat: Creating an issue template for your repository][offsite-creating-issue-template-url] (**`ISSUE_TEMPLATE`**).<br>
+  [:octocat: Creating a pull request template for your repository][offsite-creating-pr-template-url] (**`PULL_REQUEST_TEMPLATE`**).
 
 #### 2.5.2. `CHANGELOGs`
 
@@ -156,7 +156,7 @@ In order to _build community_, people need to know how you manage usage and cont
 
 [![Tasks icon][home-section-roadmap-image]][home-section-roadmap-anchor]
 
-__Usage__
+**Usage**
 
 *Generate all recommended community docs:*
 
@@ -165,10 +165,10 @@ __Usage__
 $ yo community
 ```
 
-### 3.1. __MVP1__: `README` sub-generator
-> [![MVP/Milestone][icon-road-milestone-image] __MVP1__: `README`][mvp1-url]
+### 3.1. **MVP1**: `README` sub-generator
+> [![MVP/Milestone][icon-road-milestone-image] **MVP1**: `README`][mvp1-url]
 
-__Usage__
+**Usage**
 
 *Generate a `README` document:*
 
@@ -177,10 +177,10 @@ __Usage__
 $ yo community:readme
 ```
 
-### 3.2. __MVP2__: Code Of Conduct sub-generator
-> [![MVP/Milestone][icon-road-milestone-image] __MVP2__: Code Of Conduct][mvp2-url]
+### 3.2. **MVP2**: Code Of Conduct sub-generator
+> [![MVP/Milestone][icon-road-milestone-image] **MVP2**: Code Of Conduct][mvp2-url]
 
-__Usage__
+**Usage**
 
 *Select a `CODE_OF_CONDUCT` document:*
 
@@ -189,10 +189,10 @@ __Usage__
 $ yo community:code-of-conduct
 ```
 
-### 3.3. __MVP3__: Contributing Guidelines sub-generator
-> [![MVP/Milestone][icon-road-milestone-image] __MVP3__: Contributing Guidelines][mvp3-url]
+### 3.3. **MVP3**: Contributing Guidelines sub-generator
+> [![MVP/Milestone][icon-road-milestone-image] **MVP3**: Contributing Guidelines][mvp3-url]
 
-__Usage__
+**Usage**
 
 *Generate a `CONTRIBUTING` document:*
 
@@ -201,10 +201,10 @@ __Usage__
 $ yo community:contributing
 ```
 
-### 3.4. __MVP4__: License and CLA sub-generators
-> [![MVP/Milestone][icon-road-milestone-image] __MVP4__: License and CLA][mvp4-url]
+### 3.4. **MVP4**: License and CLA sub-generators
+> [![MVP/Milestone][icon-road-milestone-image] **MVP4**: License and CLA][mvp4-url]
 
-__Usage__
+**Usage**
 
 *Select an open source `LICENSE`:*
 
@@ -213,10 +213,10 @@ __Usage__
 $ yo community:license
 ```
 
-### 3.5. __MVP5__: GitHub Issue and PR templates sub-generators
-> [![MVP/Milestone][icon-road-milestone-image] __MVP5__: GitHub Issue and PR templates][mvp5-url]
+### 3.5. **MVP5**: GitHub Issue and PR templates sub-generators
+> [![MVP/Milestone][icon-road-milestone-image] **MVP5**: GitHub Issue and PR templates][mvp5-url]
 
-__Usage__
+**Usage**
 
 *Generate a GitHub `ISSUE_TEMPLATE` and GitHub `PULL_REQUEST_TEMPLATE`:*
 
