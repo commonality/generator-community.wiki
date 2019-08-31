@@ -6,7 +6,7 @@
 1.  Test
     1.  Code standards compliance (linting)
     1.  Dependency drift
-    1.  Vulnerability detection
+    1.  Static Application Security Testing (SAST)
     1.  Unit testing
     1.  Legal compliance
 1.  Build
@@ -41,9 +41,251 @@
 
 ...
 
-### Vulnerability detection
+### Static Application Security Testing (SAST)
 
-...
+> Analyze your source code for known vulnerabilities using Static Application Security Testing (SAST).
+
+<table>
+	<thead>
+		<tr>
+			<th>
+				Language (package managers) / framework
+			</th>
+			<th>
+				Scan tool
+			</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td>
+				.NET
+			</td>
+			<td>
+				<a href="https://security-code-scan.github.io" rel="nofollow">
+					Security Code Scan
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Any
+			</td>
+			<td>
+				<a href="https://github.com/zricethezav/gitleaks">
+					Gitleaks
+				</a>
+				 and
+				<a href="https://github.com/dxa4481/truffleHog">
+					TruffleHog
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Apex (Salesforce)
+			</td>
+			<td>
+				<a href="https://pmd.github.io/pmd/index.html" rel="nofollow">
+					pmd
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				C/C++
+			</td>
+			<td>
+				<a href="https://www.dwheeler.com/flawfinder/" rel="nofollow">
+					Flawfinder
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Elixir (Phoenix)
+			</td>
+			<td>
+				<a href="https://github.com/nccgroup/sobelow">
+					Sobelow
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Go
+			</td>
+			<td>
+				<a href="https://github.com/securego/gosec">
+					Gosec
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Groovy (
+				<a href="https://ant.apache.org/" rel="nofollow">
+					Ant
+				</a>
+				,
+				<a href="https://gradle.org/" rel="nofollow">
+					Gradle
+				</a>
+				,
+				<a href="https://maven.apache.org/" rel="nofollow">
+					Maven
+				</a>
+				 and
+				<a href="https://www.scala-sbt.org/" rel="nofollow">
+					SBT
+				</a>
+				)
+			</td>
+			<td>
+				<a href="https://spotbugs.github.io/" rel="nofollow">
+					SpotBugs
+				</a>
+				 with the
+				<a href="https://find-sec-bugs.github.io/" rel="nofollow">
+					find-sec-bugs
+				</a>
+				 plugin
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Java (
+				<a href="https://ant.apache.org/" rel="nofollow">
+					Ant
+				</a>
+				,
+				<a href="https://gradle.org/" rel="nofollow">
+					Gradle
+				</a>
+				,
+				<a href="https://maven.apache.org/" rel="nofollow">
+					Maven
+				</a>
+				 and
+				<a href="https://www.scala-sbt.org/" rel="nofollow">
+					SBT
+				</a>
+				)
+			</td>
+			<td>
+				<a href="https://spotbugs.github.io/" rel="nofollow">
+					SpotBugs
+				</a>
+				 with the
+				<a href="https://find-sec-bugs.github.io/" rel="nofollow">
+					find-sec-bugs
+				</a>
+				 plugin
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Javascript
+			</td>
+			<td>
+				<a href="https://github.com/nodesecurity/eslint-plugin-security">
+					ESLint security plugin
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Node.js
+			</td>
+			<td>
+				<a href="https://github.com/ajinabraham/NodeJsScan">
+					NodeJsScan
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				PHP
+			</td>
+			<td>
+				<a href="https://github.com/FloeDesignTechnologies/phpcs-security-audit">
+					phpcs-security-audit
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Python (
+				<a href="https://pip.pypa.io/en/stable/" rel="nofollow">
+					pip
+				</a>
+				)
+			</td>
+			<td>
+				<a href="https://github.com/PyCQA/bandit">
+					bandit
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Ruby on Rails
+			</td>
+			<td>
+				<a href="https://brakemanscanner.org" rel="nofollow">
+					brakeman
+				</a>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Scala (
+				<a href="https://ant.apache.org/" rel="nofollow">
+					Ant
+				</a>
+				,
+				<a href="https://gradle.org/" rel="nofollow">
+					Gradle
+				</a>
+				,
+				<a href="https://maven.apache.org/" rel="nofollow">
+					Maven
+				</a>
+				 and
+				<a href="https://www.scala-sbt.org/" rel="nofollow">
+					SBT
+				</a>
+				)
+			</td>
+			<td>
+				<a href="https://spotbugs.github.io/" rel="nofollow">
+					SpotBugs
+				</a>
+				 with the
+				<a href="https://find-sec-bugs.github.io/" rel="nofollow">
+					find-sec-bugs
+				</a>
+				 plugin
+			</td>
+		</tr>
+		<tr>
+			<td>
+				Typescript
+			</td>
+			<td>
+				<a href="https://github.com/webschik/tslint-config-security/">
+					TSLint config security
+				</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+
+NOTE: **Note:**
+The Java analyzers can also be used for variants like the
+[Gradle wrapper](https://docs.gradle.org/current/userguide/gradle_wrapper.html),
+[Grails](https://grails.org/) and the [Maven wrapper](https://github.com/takari/maven-wrapper).
 
 ### Unit testing
 
